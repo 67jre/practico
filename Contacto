@@ -1,0 +1,8 @@
+CREATE TABLE contacto (
+    nombre_completo VARCHAR(150) NOT NULL,
+    correo VARCHAR(150) NOT NULL,
+    telefono VARCHAR(20) NOT NULL,
+    lugar_residencia VARCHAR(150) NOT NULL,
+    fecha_nacimiento DATE NOT NULL,
+    mensaje TEXT NOT NULL
+);
